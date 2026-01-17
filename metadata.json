@@ -1,0 +1,7 @@
+{
+  "name": "Clinical Trial Screening Assistant",
+  "description": "A professional, bilingual (EN/FR) AI assistant that uses real-time voice to help patients and healthcare professionals screen for clinical trial eligibility based on trial protocols.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
